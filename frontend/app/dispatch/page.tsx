@@ -1,0 +1,3 @@
+import {ResourcePage} from '@/components/ResourcePage';
+const config={"title": "Dispatch Center", "desc": "Assign drivers and vehicles, release consignments and monitor dispatch readiness.", "endpoint": "dispatch", "columns": ["shipment_id", "driver_name", "vehicle_number", "assigned_at", "status"], "fields": ["shipment_id", "driver_name", "vehicle_number", "status"], "sample": [{"shipment_id": "RS-1048", "driver_name": "Rahul Sharma", "vehicle_number": "MP09-AB-1234", "assigned_at": "10:30 AM", "status": "Dispatched"}, {"shipment_id": "RS-1046", "driver_name": "Amit Verma", "vehicle_number": "MP09-CD-5678", "assigned_at": "11:15 AM", "status": "Pending"}]};
+export default function Page(){return <ResourcePage config={config}/>;}

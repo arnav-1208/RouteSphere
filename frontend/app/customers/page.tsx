@@ -1,0 +1,3 @@
+import {ResourcePage} from '@/components/ResourcePage';
+const config={"title": "Customers", "desc": "Maintain customer accounts, service contacts and shipment relationships.", "endpoint": "customers", "columns": ["company_name", "contact_name", "email", "phone", "status"], "fields": ["company_name", "contact_name", "email", "phone", "status"], "sample": [{"company_name": "Northstar Retail", "contact_name": "Priya Mehta", "email": "ops@northstar.example", "phone": "9876500011", "status": "Active"}, {"company_name": "Apex Electronics", "contact_name": "Vikram Rao", "email": "logistics@apex.example", "phone": "9876500022", "status": "Active"}]};
+export default function Page(){return <ResourcePage config={config}/>;}

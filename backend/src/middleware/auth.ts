@@ -1,0 +1,4 @@
+import {Request,Response,NextFunction} from 'express';import jwt from 'jsonwebtoken';
+export type AuthUser={id:string;email:string;role:string;tenant_id:string};declare global{namespace Express{interface Request{user?:AuthUser}}}
+export function authenticate(req:Request,res:Response,next:NextFunction){const h=req.headers.authorization;if(!h?.startsWith('Bearer '))return res.status(401).json({success:false,message:'Authentication required'});try{req.user=jwt.verify(h.slice(7),process.env.JWT_SECRET||'dev_only_change_this_secret') as AuthUser;next()}catch{return res.status(401).json({success:false,message:'Invalid or expired token'})}}
+export function allow(...roles:string[]){return (req:Request,res:Response,next:NextFunction)=>{if(!req.user)return res.status(401).json({success:false,message:'Authentication required'});if(!roles.includes(req.user.role))return res.status(403).json({success:false,message:'You do not have permission for this operation'});next()}}

@@ -1,0 +1,3 @@
+import {ResourcePage} from '@/components/ResourcePage';
+const config={"title": "Settings & Access", "desc": "Manage workspace preferences, team access, roles and security configuration.", "endpoint": "users", "columns": ["name", "email", "role", "is_active"], "fields": ["name", "email", "role", "password"], "sample": [{"name": "Admin User", "email": "admin@routesphere.local", "role": "Fleet Administrator", "last_login": "Today", "status": "Active"}, {"name": "Dispatcher One", "email": "dispatcher@routesphere.local", "role": "Dispatcher", "last_login": "Today", "status": "Active"}]};
+export default function Page(){return <ResourcePage config={config}/>;}

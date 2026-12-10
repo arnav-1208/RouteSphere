@@ -1,0 +1,3 @@
+import {ResourcePage} from '@/components/ResourcePage';
+const config={"title": "Analytics & Reports", "desc": "Explore delivery performance, fleet utilization, route efficiency and operational trends.", "endpoint": "analytics/reports", "columns": ["report_name", "period", "shipments", "on_time_rate", "generated_at"], "fields": ["report_name", "period", "shipments", "on_time_rate"], "sample": [{"report_name": "Daily Delivery Performance", "period": "Today", "shipments": 128, "on_time_rate": "94.6%", "generated_at": "12:00 PM"}, {"report_name": "Fleet Utilization", "period": "This week", "shipments": 864, "on_time_rate": "91.2%", "generated_at": "09:00 AM"}]};
+export default function Page(){return <ResourcePage config={config}/>;}

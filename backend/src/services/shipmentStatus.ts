@@ -1,0 +1,2 @@
+export const allowedShipmentTransitions:Record<string,string[]>={Pending:['Dispatched','Delayed'],Dispatched:['In Transit','Delayed'],'In Transit':['Out for Delivery','Delivered','Delayed','Delivery Failed'],'Out for Delivery':['Delivered','Delivery Failed','Delayed'],Delayed:['In Transit','Out for Delivery','Delivered'],'Delivery Failed':['Out for Delivery'],Delivered:[]};
+export function canTransitionShipment(from:string,to:string):boolean{return from===to||Boolean(allowedShipmentTransitions[from]?.includes(to));}

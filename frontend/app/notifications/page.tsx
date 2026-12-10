@@ -1,0 +1,3 @@
+import {ResourcePage} from '@/components/ResourcePage';
+const config={"title": "Notifications", "desc": "Operational alerts for delayed shipments, dispatch events and service health.", "endpoint": "notifications", "columns": ["title", "message", "channel", "created_at", "status"], "fields": ["title", "message", "channel", "status"], "sample": [{"title": "Shipment delay detected", "message": "RS-1045 is running 45 minutes behind schedule.", "channel": "In-app", "created_at": "12:02 PM", "status": "Unread"}, {"title": "Vehicle maintenance due", "message": "MP09-AB-1234 service is due in 5 days.", "channel": "Email", "created_at": "Yesterday", "status": "Read"}]};
+export default function Page(){return <ResourcePage config={config}/>;}

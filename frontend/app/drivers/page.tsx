@@ -1,0 +1,3 @@
+import {ResourcePage} from '@/components/ResourcePage';
+const config={"title": "Drivers", "desc": "Manage driver profiles, licence details, availability and shipment assignments.", "endpoint": "fleet/drivers", "columns": ["name", "phone", "licence_number", "availability_status", "assigned_vehicle"], "fields": ["name", "phone", "licence_number", "availability_status"], "sample": [{"name": "Rahul Sharma", "phone": "9876501234", "licence_number": "MP-DRV-10021", "availability_status": "On Duty", "assigned_vehicle": "MP09-AB-1234"}, {"name": "Amit Verma", "phone": "9876505678", "licence_number": "MP-DRV-10022", "availability_status": "Available", "assigned_vehicle": "—"}]};
+export default function Page(){return <ResourcePage config={config}/>;}

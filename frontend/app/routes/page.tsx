@@ -1,0 +1,3 @@
+import {ResourcePage} from '@/components/ResourcePage';
+const config={"title": "Route Planning", "desc": "Sequence delivery stops and calculate practical routes with capacity constraints.", "endpoint": "routes", "columns": ["route_name", "origin", "destination", "distance_km", "estimated_minutes", "status"], "fields": ["route_name", "origin", "destination", "distance_km", "status"], "sample": [{"route_name": "Central Corridor", "origin": "Indore", "destination": "Bhopal", "distance_km": 195, "estimated_minutes": 240, "status": "Optimized"}, {"route_name": "West Corridor", "origin": "Indore", "destination": "Mumbai", "distance_km": 585, "estimated_minutes": 660, "status": "Planned"}]};
+export default function Page(){return <ResourcePage config={config}/>;}

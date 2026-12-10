@@ -1,0 +1,3 @@
+import {ResourcePage} from '@/components/ResourcePage';
+const config={"title": "Maintenance", "desc": "Schedule preventive maintenance, record repairs and track vehicle downtime.", "endpoint": "fleet/maintenance", "columns": ["vehicle_number", "maintenance_type", "scheduled_date", "cost", "status"], "fields": ["vehicle_number", "maintenance_type", "scheduled_date", "status"], "sample": [{"vehicle_number": "MP09-AB-1234", "maintenance_type": "Preventive service", "scheduled_date": "2026-12-15", "cost": "₹8,500", "status": "Scheduled"}, {"vehicle_number": "MP09-EF-9012", "maintenance_type": "Brake inspection", "scheduled_date": "2026-12-08", "cost": "₹3,200", "status": "Completed"}]};
+export default function Page(){return <ResourcePage config={config}/>;}

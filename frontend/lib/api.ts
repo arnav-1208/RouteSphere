@@ -1,0 +1,2 @@
+const API=process.env.NEXT_PUBLIC_API_URL||'http://localhost:5004/api/v1';
+export async function api<T=any>(path:string,init:RequestInit={}):Promise<T>{const token=typeof window!=='undefined'?localStorage.getItem('rs_token'):null;const res=await fetch(`${API}${path}`,{...init,headers:{'Content-Type':'application/json',...(token?{Authorization:`Bearer ${token}`} :{}),...(init.headers||{})},cache:'no-store'});const data=await res.json().catch(()=>({message:'Unexpected server response'}));if(!res.ok)throw new Error(data.message||`Request failed (${res.status})`);return data;}

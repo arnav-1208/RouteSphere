@@ -1,0 +1,3 @@
+import {ResourcePage} from '@/components/ResourcePage';
+const config={"title": "Warehouse", "desc": "Monitor inbound and outbound consignments, storage locations and handling status.", "endpoint": "warehouse", "columns": ["warehouse_name", "location", "shipment_id", "handling_status", "updated_at"], "fields": ["warehouse_name", "location", "shipment_id", "handling_status"], "sample": [{"warehouse_name": "Indore Central Hub", "location": "Indore, MP", "shipment_id": "RS-1048", "handling_status": "Ready for Dispatch", "updated_at": "Today"}, {"warehouse_name": "Bhopal Distribution", "location": "Bhopal, MP", "shipment_id": "RS-1046", "handling_status": "Received", "updated_at": "Today"}]};
+export default function Page(){return <ResourcePage config={config}/>;}
